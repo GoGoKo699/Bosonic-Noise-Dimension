@@ -67,6 +67,10 @@ The program never labels a single-input coherent information as an optimized cap
 
 The same command evaluates the binary prior with mean input $`J/2`$, no physical loss, and limiting displacement variance scale $`1/2`$. It obtains the zero-shift probability from the modified Bessel function and diagonalizes the environment's two-by-two Gram matrix. The limiting shift-only uncertainty is about **0.661005 bits per use**. The limiting coherent information with the environment term is about **0.457863 qubits per use**. This calculation needs no Fock cutoff. The [comparison chapter](../science/07-cyclic-phase.md#a-binary-example) explains the terms and links the optimized capacity proof.
 
+## Correlated displacement pair
+
+Run `python3 verification/verify_correlated_blocks.py`. The verifier checks the Gaussian-marginal pair's covariance and third moment using angular quadrature on integer Fourier modes. It then uses mpmath interval arithmetic to enclose the [closed-form coherent-information lower bound](../science/08-correlated-blocks.md#positive-rate-at-finite-energy-and-nonzero-jitter). At 100 photons per oscillator the certified thresholds are 0.80 and 0.67 qubits per two-mode block at jitter variances zero and $`10^{-4}`$, respectively. The interval encloses the analytic lower bound. The bound applies to asymptotic coding across complete blocks.
+
 ## Hosted mathematics
 
 The [read-only workflow](../.github/workflows/hosted-math.yml) checks the exact head commit of a pull request originating in this repository. It first probes the overview, then visits every tracked Markdown reader page on GitHub at widths of 1440 and 760 pixels. The [collector](hosted_math/capture_hosted_math.cjs) compares the hosted MathML with the source expressions, checks missing or altered symbols and suspicious geometry, and saves screenshots alongside its reports.

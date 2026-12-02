@@ -150,3 +150,13 @@ Adding an independent unit-width uniform variable converts discrete entropy to d
 **Bosonic Phase Noise Capacity**, [source at commit `2080352d5c356b3a87d8cc8780b787bc3ca0fc5f`](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/tree/2080352d5c356b3a87d8cc8780b787bc3ca0fc5f).
 
 The [phase quantization](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/2080352d5c356b3a87d8cc8780b787bc3ca0fc5f/science/02-phase-quantization.md) and [capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/2080352d5c356b3a87d8cc8780b787bc3ca0fc5f/science/03-capacity.md) accounts are the closest conceptual antecedent: capacity loss is expressed through noise entropy at the energy-dependent resolution. The different commutative model, resolution and proof tools are compared explicitly in [Related work](../science/06-related-work.md). This is a source-revision citation, not a claim of peer-reviewed publication or an adopted joint project.
+
+## Correlated Gaussian memory and reactivation
+
+Giovanna Ruggeri and Stefano Mancini, **Quantum Gaussian channels with additive correlated classical noise** (2006). [arXiv:quant-ph/0609018](https://arxiv.org/abs/quant-ph/0609018).
+
+Joachim Schäfer, Evgueni Karpov and Nicolas J. Cerf, **Gaussian capacity of the quantum bosonic memory channel with additive correlated Gaussian noise**, *Physical Review A* **84**, 032318 (2011). [DOI](https://doi.org/10.1103/PhysRevA.84.032318).
+
+Stefano Pirandola, **Entanglement reactivation in separable environments**, *New Journal of Physics* **15**, 113046 (2013). [DOI](https://doi.org/10.1088/1367-2630/15/11/113046) · [arXiv:1210.2119](https://arxiv.org/abs/1210.2119).
+
+The first two sources analyze classical rates for additive Gaussian memory. Pirandola proves reactivation by correlated environments, including a Gaussian example detected through its off-diagonal covariance. [Related work](../science/06-related-work.md#correlation-and-entanglement-reactivation) compares those results with the joint bin-entropy theorem and the covariance-matched displacement pair.
