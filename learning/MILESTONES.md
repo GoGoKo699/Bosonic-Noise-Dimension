@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Scientific account](../science/README.md)
 
-This map follows one scientific question: **how does the amount of classical noise resolved by an energy-constrained oscillator determine its ability to transmit quantum information?** Its thirty understanding targets connect the channel model, the capacity proof, the circular-noise example and the effect of Gaussian broadening. They identify the load-bearing ideas; the canonical scientific pages contain the complete derivations and technical qualifications.
+This map follows one scientific question: **how does the amount of classical noise resolved by an energy-constrained oscillator determine its ability to transmit quantum information?** Its thirty understanding targets connect the channel model, the capacity proof, the circular-noise example, Gaussian broadening and correlation across oscillators. They identify the load-bearing ideas; the canonical scientific pages contain the complete derivations and technical qualifications.
 
 ## One educational anchor
 
@@ -14,7 +14,7 @@ The anchor supplies foundations in entropy, quantum channels, coding, infinite-d
 
 **Background/preliminaries comprises M01–M12.** It begins with a single oscillator and displacement, then connects quantum and classical entropy to channel comparisons, coding and infinite-dimensional limits. Its final milestone assembles the operational setting and the two proof obligations.
 
-**Narrative/innovation comprises M13–M30.** It begins with the entropy cost of a small displacement cell, combines the lower and upper bounds into a capacity law, and then develops classification, explicit examples and robustness. Its final milestones test how the result changes under a growing cyclic phase alphabet and connect that comparison to the original physical question.
+**Narrative/innovation comprises M13–M30.** It begins with the entropy cost of a small displacement cell, combines the lower and upper bounds into a capacity law, and then develops classification, explicit examples and robustness. Its final milestones test how correlations or a growing cyclic phase alphabet change the rate, and connect both effects to the original physical question.
 
 The twelve/eighteen allocation reflects the project's structure: several kinds of background must meet, but the main explanatory work lies in the noncommuting-noise proof and its consequences. Within each phase, the order moves from individual objects and mechanisms to the global argument. Dependencies below name earlier milestones; they do not impose a separate reading programme.
 
@@ -46,8 +46,8 @@ The twelve/eighteen allocation reflects the project's structure: several kinds o
 | M24 | Narrative/innovation | Exact circular entropy exchange through charge sectors |
 | M25 | Narrative/innovation | A capacity separation at matched covariance |
 | M26 | Narrative/innovation | A positive finite-energy rate with nonzero Gaussian jitter |
-| M27 | Narrative/innovation | The finite ceiling created by fixed broadening |
-| M28 | Narrative/innovation | The general joint energy–broadening crossover |
+| M27 | Narrative/innovation | The energy–broadening crossover and finite ceiling |
+| M28 | Narrative/innovation | Joint resolution in correlated displacement blocks |
 | M29 | Narrative/innovation | The growing cyclic phase alphabet and the quantum environment of a shift |
 | M30 | Narrative/innovation | What photon statistics and resolved displacement entropy determine |
 
@@ -263,34 +263,34 @@ The twelve/eighteen allocation reflects the project's structure: several kinds o
 - **Conceptual connection.** The mixed charge-sector inequality gives a rigorous achievable bound, not an exact broadened-channel capacity or an efficient code.
 - **Sources.** **Holevo:** §§7.3 (p. 132), 12.3.4–12.3.5 (pp. 281, 284), 12.6.2 (p. 324). **Science:** [broadening bound](../science/05-broadening.md#a-quantitative-finite-energy-lower-bound); [nonzero-jitter example](../science/05-broadening.md#a-nonzero-jitter-example); [numerical verification](../verification/README.md).
 
-### M27 — A fixed background creates a finite ceiling
+### M27 — The energy–broadening crossover and finite ceiling
 
-- **Central question.** Why does every fixed positive Gaussian broadening change the large-energy conclusion?
-- **Understanding target.** Explain why the broadened ring has a smooth finite-entropy density and a finite Gaussian-reference relative-entropy bound. Conclude that its capacity approaches a finite ceiling as energy increases, without identifying the ceiling's exact value.
-- **Dependencies and story role.** M16, M22 and M26. Places the finite-energy witness inside the correct fixed-channel asymptotic regime.
-- **Conceptual connection.** Positive finite-energy transmission and a zero coefficient of logarithmic growth are compatible; the amount of broadening determines which question is being answered.
-- **Sources.** **Holevo:** §§7.1 (p. 126), 11.2 (p. 237), 12.6.2–12.6.3 (pp. 324, 325). **Science:** [capacity saturation at fixed background noise](../science/05-broadening.md#capacity-saturation-at-fixed-background-noise).
+- **Central question.** Which scale controls capacity when energy and Gaussian jitter vary?
+- **Understanding target.** Combine independent Gaussian variances into $`b+(E+1)^{-1}`$ and use smoothing entropy to identify the effective bin width for an arbitrary finite-second-moment base law. Recover the circle's effective energy $`\min\{E,\sigma^{-2}\}`$ for $`b=\sigma^2`$, and logarithmic coefficient $`\min\{1/2,\alpha\}`$ for $`\sigma(E)=E^{-\alpha}`$ with $`\alpha\gt0`$. At fixed positive jitter, explain why the broadened circle has finite relative entropy to the Gaussian reference and a finite capacity ceiling.
+- **Dependencies and story role.** M16, M17, M19, M22, M25 and M26. Reconciles the ideal circle and its finite-jitter limits.
+- **Conceptual connection.** Input energy improves resolution until it reaches the thickness created by independent Gaussian jitter. Positive finite-energy capacity can coexist with saturation at large energy.
+- **Sources.** **Holevo:** §§7.1 (p. 126), 11.2 (p. 237), 11.5 (p. 243), 12.3.4 (p. 281), 12.6.2–12.6.4 (pp. 324–328). **Science:** [crossover](../science/05-broadening.md#the-general-energybroadening-crossover), [saturation](../science/05-broadening.md#capacity-saturation-at-fixed-background-noise) and [order of limits](../science/05-broadening.md#orders-of-limits-and-scope).
 
-### M28 — The joint energy–broadening crossover
+### M28 — Joint resolution in correlated displacement blocks
 
-- **Central question.** Which scale controls capacity when energy increases and Gaussian jitter decreases?
-- **Understanding target.** For jitter variance $`b`$, combine the independent Gaussian variances into $`b+(E+1)^{-1}`$. Use the smoothing entropy comparison to identify that effective variance for an arbitrary finite-second-moment noise law. Recover the circular result with effective energy $`\min\{E,\sigma^{-2}\}`$ for $`b=\sigma^2`$ and the coefficient $`\min\{1/2,\alpha\}`$ for $`\sigma(E)=E^{-\alpha}`$ with positive $`\alpha`$.
-- **Dependencies and story role.** M17, M19 and M25–M27. Reconciles the ideal circle and its finite-jitter limits using the general crossover law.
-- **Conceptual connection.** Input energy improves resolution until it reaches the thickness created by independent Gaussian jitter.
-- **Sources.** **Holevo:** §§11.5 (p. 243), 12.3.4 (p. 281), 12.6.4 (p. 328), as constraint and entropy foundations. **Science:** [general crossover](../science/05-broadening.md#the-general-energybroadening-crossover) and [order of limits](../science/05-broadening.md#orders-of-limits-and-scope).
+- **Central question.** How can a block transmit quantum information when each of its marginal channels breaks entanglement?
+- **Understanding target.** Show why combining the thermal-input and smoothing arguments uses one joint bin label and gives an error per oscillator bounded independently of the number in the block. For the harmonic-angle Gaussian pair, derive equal covariance and marginal channels, then use the Lipschitz graph to find the two-dimensional joint entropy growth. Interpret the resulting half-logarithmic capacity per mode, the finite-energy witness after jitter and the restriction to feedback between complete block calls.
+- **Dependencies and story role.** M02, M06, M14–M20 and M25–M27. Extends the operational distinction from one oscillator's noise geometry to dependence among several oscillators.
+- **Conceptual connection.** Covariance and single-mode channel tests can both agree even when joint resolved noise entropy differs.
+- **Sources.** **Holevo:** §§7.3 (p. 132), 10.3.2 (p. 206), 11.5 (p. 243), 12.2.1–12.2.3 (pp. 265–269), 12.3.4–12.3.5 (pp. 281, 284), 12.6.2 (p. 324). **Science:** [block theorem](../science/08-correlated-blocks.md#model-and-capacity-law), [Gaussian-marginal pair](../science/08-correlated-blocks.md#gaussian-marginals-and-identical-covariance), and [finite-energy witness](../science/08-correlated-blocks.md#positive-rate-at-finite-energy-and-nonzero-jitter).
 
 ### M29 — A growing cyclic phase alphabet changes the rate
 
 - **Central question.** What changes when weak Gaussian displacement follows a cyclic phase twirl with a growing alphabet?
 - **Understanding target.** Use the displacement-only estimate with base law $`\delta_0`$ to obtain $`\log_2 J+O(1)`$ at energy $`eJ`$ and variance $`\beta/J`$. Explain how the twirl leaves a code within one residue, how the output residue resolves the net shift modulo $`J`$, and why different loss and gain alternatives can still contribute to the same environmental vector.
-- **Dependencies and story role.** M04, M09, M17, M24 and M28. Compares a new noise composition with the displacement-only result under the same energy and Gaussian variance.
+- **Dependencies and story role.** M04, M09, M17, M24 and M27. Compares a new noise composition with the displacement-only result under the same energy and Gaussian variance.
 - **Conceptual connection.** The two vacuum modes in the Gaussian dilation can retain conditional quantum information within a single observed shift.
 - **Sources.** **Holevo:** §§6.6–6.7 (pp. 115, 119), 10.3.2–10.3.3 (pp. 206, 208), 12.6.2–12.6.4 (pp. 324–328). **Science:** [cyclic phase and weak displacement](../science/07-cyclic-phase.md).
 
 ### M30 — The complete operational conclusion
 
 - **Central question.** What does the project establish about quantum communication through random phase-space noise, and where does the conclusion stop?
-- **Understanding target.** Connect the finite-resolution law, dimension coefficient, boundedness criterion, circular separation and broadening crossover. Keep the model and input budget explicit. In the cyclic comparison, explain the strict gap between two limiting capacities with identical Fock transitions. Attribute the coding, Gaussian dilation and relative-entropy comparison to their sources and identify the distinct scope of the two capacity laws.
+- **Understanding target.** Connect the finite-resolution law, dimension coefficient, boundedness criterion, circular separation, broadening crossover and correlated-block witness. Keep the model, input budget and location of any feedback explicit. In the cyclic comparison, explain the strict gap between two limiting capacities with identical Fock transitions. Attribute the coding, Gaussian dilation and relative-entropy comparison to their sources and identify the distinct scope of the displacement-only and composed-channel capacity laws.
 - **Dependencies and story role.** M12, M19–M22 and M25–M29. Synthesizes the narrative rather than adding another independent result.
-- **Conceptual connection.** Resolved noise entropy controls the displacement-only law. Under the growing cyclic twirl, the overlaps within each shift determine the order-one rate as well.
+- **Conceptual connection.** Resolved joint noise entropy controls the displacement-only law. Under the growing cyclic twirl, the overlaps within each shift determine the order-one rate as well.
 - **Sources.** **Holevo:** §§7.1–7.3 (pp. 126–132), 10.3.2–10.3.3 (pp. 206, 208), 11.5 (p. 243), 12.6.4 (p. 328). **Science:** [connected scientific account](../science/README.md#the-connected-argument), [related work](../science/06-related-work.md), and [same-transition comparison](../science/07-cyclic-phase.md#what-the-shift-discards).

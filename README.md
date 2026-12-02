@@ -32,6 +32,14 @@ If the Rényi information dimension $`d(\mu)`$ exists, then both capacities have
 =1-\frac{d(\mu)}2.
 ```
 
+## Correlated displacement blocks
+
+For a block of $`m`$ oscillators, the [capacity law](science/08-correlated-blocks.md) replaces the one-mode bin entropy by the joint bin entropy divided by $`m`$. The additive error per oscillator stays uniform in block size. Blocks are independently drawn, and two-way communication may adapt between whole block calls.
+
+A [two-mode example](science/08-correlated-blocks.md#gaussian-marginals-and-identical-covariance) has the same Gaussian entanglement-breaking marginal channel on each oscillator and the same four-dimensional covariance as two independent Gaussian kicks. The joint channel delivers both ordinary and two-way-assisted capacity of $`\tfrac12\log_2 E+O(1)`$ per oscillator. The independent channel has zero capacity.
+
+The [smooth example](science/08-correlated-blocks.md#positive-rate-at-finite-energy-and-nonzero-jitter) preserves those marginals and covariance. At 100 photons per oscillator and independent jitter variance $`10^{-4}`$, its unassisted achievable rate exceeds **0.67 qubits per two-mode block**.
+
 ## What the law reveals
 
 | Result | Consequence |
@@ -52,7 +60,7 @@ The [Gaussian-broadening theorem](science/05-broadening.md#the-general-energybro
 
 ## Read the science
 
-Start with the [scientific overview](science/README.md) and [model](science/01-model.md). The proof proceeds from [thermal achievability and information dimension](science/02-capacity-law.md) to the [adaptive converse](science/03-converse.md), followed by the [circle](science/04-circular-noise.md) and [Gaussian broadening](science/05-broadening.md).
+Start with the [scientific overview](science/README.md) and [model](science/01-model.md). The proof proceeds from [thermal achievability and information dimension](science/02-capacity-law.md) to the [adaptive converse](science/03-converse.md), followed by the [circle](science/04-circular-noise.md), [Gaussian broadening](science/05-broadening.md) and the [correlated-block extension](science/08-correlated-blocks.md).
 
 The [related-work account](science/06-related-work.md) credits earlier bosonic dephasing, non-Gaussian communication and channel simulation. The entropy-resolution principle is shared with the pinned [Bosonic Phase Noise Capacity](references/README.md#phase-project) antecedent. The displacement argument treats noncommuting planar errors with a different energy-dependent resolution. The [bibliography](references/README.md) identifies the imported coding, entanglement and classical-entropy results.
 
@@ -64,11 +72,11 @@ The [learning route](learning/README.md) connects the physical question to the p
 
 ## Reproduce the finite calculations
 
-From the repository root, run the commands in [verification](verification/README.md). The program evaluates the circular entropy and the nonzero-jitter witness, checks the charge-distribution formula against a separate finite-Fock calculation, and reconstructs the binary environment spectrum in the cyclic-phase comparison. It documents truncation and numerical error controls. The capacity results follow from the analytical proofs.
+From the repository root, run the commands in [verification](verification/README.md). The program evaluates the circular entropy and the nonzero-jitter witness, checks the charge-distribution formula against a separate finite-Fock calculation, and reconstructs the binary environment spectrum in the cyclic-phase comparison. A second verifier checks the correlated pair's angular moments and certifies its finite-energy rate bounds by interval arithmetic. The capacity results follow from the analytical proofs.
 
 ## Scope
 
-The main capacity law is for known finite-second-moment displacement laws with independent hidden draws on each use. The broadening crossover allows the Gaussian variance to vary with the input budget. The cyclic-phase comparison additionally includes a growing phase alphabet and optional weak photon loss. Each model constrains the mean encoded input across channel uses, averaging over adaptive histories when applicable.
+The displacement laws are known and have finite second moment, with independent hidden draws across calls. In the correlated model, a call transfers all oscillators of one block. Protocols that send a mode only after observing another output of the same block have a different causal interface. The broadening crossover allows the Gaussian variance to vary with the input budget. The cyclic-phase comparison additionally includes a growing phase alphabet and optional weak photon loss. Each model constrains the mean encoded input across channel uses, averaging over adaptive histories when applicable.
 
 ## Purpose and contact
 

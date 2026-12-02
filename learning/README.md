@@ -16,8 +16,9 @@ The [common map](MILESTONES.md) contains exactly thirty understanding targets, o
 | M07–M12 | How do entropy comparisons become operational statements about arbitrary quantum codes? | [Capacity framework](HOLEVO_BRIDGE.md#from-coherent-information-to-the-stated-capacity) |
 | M13–M19 | Why do the achievable and upper bounds contain the same finite-resolution noise entropy? | [Lower bound](../science/02-capacity-law.md) and [converse](../science/03-converse.md) |
 | M20–M22 | What do information dimension and relative entropy each classify? | [Dimension consequences](../science/02-capacity-law.md#consequences) and [boundedness criterion](../science/03-converse.md#when-is-the-unconstrained-capacity-finite) |
-| M23–M28 | How do the circle, the finite-jitter example and the crossover express the result physically? | [Circle](../science/04-circular-noise.md), [worked example](HOLEVO_BRIDGE.md#worked-example-a-broadened-ring-versus-its-gaussian-comparator) and [broadening](../science/05-broadening.md) |
-| M29–M30 | How do the displacement law, a growing phase alphabet, and same-shift environment coherence lead to different rate predictions? | [Cyclic phase comparison](../science/07-cyclic-phase.md) and [related work](../science/06-related-work.md) |
+| M23–M27 | How do the circle, the finite-jitter example and the crossover express the result physically? | [Circle](../science/04-circular-noise.md), [worked example](HOLEVO_BRIDGE.md#worked-example-a-broadened-ring-versus-its-gaussian-comparator) and [broadening](../science/05-broadening.md) |
+| M28 | What changes when kicks within one multimode call are correlated? | [Joint bin entropy and the Gaussian-marginal example](../science/08-correlated-blocks.md) |
+| M29–M30 | How do correlated kicks and a growing phase alphabet expose different limitations of simpler noise descriptions? | [Cyclic phase comparison](../science/07-cyclic-phase.md) and [related work](../science/06-related-work.md) |
 
 ## The mechanism in one connected account
 
@@ -78,6 +79,12 @@ The [worked calculation](HOLEVO_BRIDGE.md#worked-example-a-broadened-ring-versus
 At any fixed positive jitter, the broadened circle has a finite capacity ceiling. The [general crossover](../science/05-broadening.md) adds the jitter variance to the variance $`(E+1)^{-1}`$ set by the carrier. For the circle, this gives an effective energy of order $`\min\{E,\sigma^{-2}\}`$ at small positive jitter width $`\sigma`$. The same variance rule applies to any base law with bounded second moment.
 
 The displacement-only capacity estimates use a known IID law with finite second moment, with each actual kick hidden and the mean-photon budget averaged over the block. The smoothing dilation enters that converse as an auxiliary operation on the receiver's output. Efficient implementations and guarantees at fixed blocklength are separate questions.
+
+## Move from one oscillator to a correlated block
+
+When a full block is delivered together, use one joint label for the vector of displacements. A product thermal state still bounds the entropy inside one joint cell. The converse compares the correlated smoothed law to a product of entanglement-breaking Gaussian channels. Both errors grow at most in proportion to the number of transmitted oscillators, so the bound per oscillator stays uniform.
+
+For two oscillators, doubling the first kick's angle at the same random radius makes the second kick Gaussian too. Orthogonality of the angles' first and second harmonics leaves the full covariance equal to that of independent Gaussian kicks. Quantizing the first kick almost determines the second cell, so the joint noise consumes less of the rate. The [worked block example](../science/08-correlated-blocks.md#gaussian-marginals-and-identical-covariance) retains a positive unassisted rate at finite energy even after small Gaussian jitter. The proof uses independent blocks and allows feedback between complete calls.
 
 ## Add a growing cyclic phase alphabet
 

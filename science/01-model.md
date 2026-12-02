@@ -129,6 +129,6 @@ D(f\Vert g_1)=-h(f)+\log_2\pi+M\log_2 e.
 
 ## Boundaries of the physical comparison
 
-The channel contains additive displacement noise only. Photon loss, damping, a finite-resolution side channel identifying the kick, correlated uses and an energy-dependent noise law define different problems. A known deterministic displacement can be inverted by the decoder and costs no communication rate in this resource model.
+The channel contains additive displacement noise only. Photon loss, damping, a finite-resolution side channel identifying the kick and an energy-dependent noise law define different problems. The [correlated-block extension](08-correlated-blocks.md) treats joint noise within each complete block call, with independent draws between those calls. A known deterministic displacement can be inverted by the decoder and costs no communication rate in this resource model.
 
 The [circle example](04-circular-noise.md) compares laws with the same mean and covariance under these conventions. Its separation holds for the unrestricted unassisted and assisted rates. The [Gaussian-broadening page](05-broadening.md) gives an explicit positive rate at finite energy for a broadened circle and locates the crossover in energy for general displacement laws.
