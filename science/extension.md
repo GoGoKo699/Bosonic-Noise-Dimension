@@ -14,7 +14,7 @@ Fix B independent blocks and write L = Bm. Sample the full noise sequence Z and 
 
 Compare this extended state by relative entropy, in bits, with a state of the form
 
-    separable comparison memory σ_AB  ⊗  independent standard Gaussian labels on R.
+    separable σ_AB  ⊗  independent standard Gaussian labels on R.
 
 Initially take exactly the same separable starting state. The initial divergence is B times D(law(Y_block) ∥ standard Gaussian product). By the [joint smoothing estimate](08-correlated-blocks.md) this is at most
 
