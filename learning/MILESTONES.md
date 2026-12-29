@@ -294,3 +294,9 @@ The twelve/eighteen allocation reflects the project's structure: several kinds o
 - **Dependencies and story role.** M12, M19–M22 and M25–M29. Synthesizes the narrative rather than adding another independent result.
 - **Conceptual connection.** Resolved joint noise entropy controls the displacement-only law. Under the growing cyclic twirl, the overlaps within each shift determine the order-one rate as well.
 - **Sources.** **Holevo:** §§7.1–7.3 (pp. 126–132), 10.3.2–10.3.3 (pp. 206, 208), 11.5 (p. 243), 12.6.4 (p. 328). **Science:** [connected scientific account](../science/README.md#the-connected-argument), [related work](../science/06-related-work.md), and [same-transition comparison](../science/07-cyclic-phase.md#what-the-shift-discards).
+
+## Apply the final milestone
+
+**Two identical kicks.** Suppose both slots receive Z. In the fine histogram the two indices coincide, so the joint entropy equals the single entropy. Replacing the second kick by an independent one doubles that cost. Giving the controller the exact first kick for free would erase the second uncertainty. The proof avoids both changes by charging one smoothed joint law and keeping all future labels outside the apparatus.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)

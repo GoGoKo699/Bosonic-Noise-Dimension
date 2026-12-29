@@ -28,3 +28,7 @@ For [correlated displacement blocks](08-correlated-blocks.md), the joint bin ent
 In the [cyclic-phase comparison](07-cyclic-phase.md), adding a growing phase twirl before weak Gaussian displacement changes the logarithmically growing rate into a finite limiting rate at the same input budget and displacement scale. The comparison isolates an environment contribution that remains invisible to photon-number transition probabilities.
 
 The theorem concerns unrestricted asymptotic communication. The finite computations check the stated examples and identities, while the written converse treats arbitrary allowed codes.
+
+## Feedback inside a correlated block
+
+The [causal converse](extension.md) permits two-way messages and updated inputs between individual kicks, including kicks with singular joint laws. Even with this extra information, the gain over unassisted block coding is bounded per oscillator independently of energy and block length.
