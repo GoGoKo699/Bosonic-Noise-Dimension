@@ -76,3 +76,7 @@ Run `python3 verification/verify_correlated_blocks.py`. The verifier checks the 
 The [read-only workflow](../.github/workflows/hosted-math.yml) checks the exact head commit of a pull request originating in this repository. It first probes the overview, then visits every tracked Markdown reader page on GitHub at widths of 1440 and 760 pixels. The [collector](hosted_math/capture_hosted_math.cjs) compares the hosted MathML with the source expressions, checks missing or altered symbols and suspicious geometry, and saves screenshots alongside its reports.
 
 This verifies the displayed mathematical content at the captured source and time. The screenshots still require visual inspection, and neither rendering comparisons nor a passing workflow establish mathematical correctness. A failed or interrupted attempt remains a failed attempt; changes require a new capture of the affected source.
+
+## Feedback inside a correlated block
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

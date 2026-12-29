@@ -32,6 +32,12 @@ If the Rényi information dimension $`d(\mu)`$ exists, then both capacities have
 =1-\frac{d(\mu)}2.
 ```
 
+## Feedback inside a correlated block
+
+The [causal converse](science/extension.md) permits two-way messages and updated inputs between individual kicks, including kicks with singular joint laws. Even with this extra information, the gain over unassisted block coding is bounded per oscillator independently of energy and block length.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Correlated displacement blocks
 
 For a block of $`m`$ oscillators, the [capacity law](science/08-correlated-blocks.md) replaces the one-mode bin entropy by the joint bin entropy divided by $`m`$. The additive error per oscillator stays uniform in block size. Blocks are independently drawn, and two-way communication may adapt between whole block calls.
